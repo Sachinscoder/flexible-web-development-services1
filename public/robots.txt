@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Sitemap: http://www.flexiblewebdevelopment.com/sitemap.xml

@@ -1,0 +1,27 @@
+{
+ "name": "flexible-web-development-services",
+ "private": true,
+ "version": "1.0.0",
+ "type": "module",
+ "scripts": {
+  "dev": "concurrently \"node server/index.js\" \"vite\"",
+  "build": "vite build",
+  "start": "node server/index.js",
+  "build:static": "vite build --mode static --outDir dist-static && node scripts/static-post.mjs"
+ },
+ "dependencies": {
+  "react": "18.3.1",
+  "react-dom": "18.3.1",
+  "react-router-dom": "6.28.0",
+  "lucide-react": "0.383.0",
+  "express": "4.21.2",
+  "nodemailer": "6.10.1",
+  "dotenv": "16.4.7",
+  "better-sqlite3": "11.7.0"
+ },
+ "devDependencies": {
+  "vite": "5.4.11",
+  "@vitejs/plugin-react": "4.3.4",
+  "concurrently": "9.1.2"
+ }
+}
